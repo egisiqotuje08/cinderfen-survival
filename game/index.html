@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cinderfen — Ember &amp; Mire Survival</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main id="stage" aria-label="Cinderfen Survival Game">
+    <canvas id="game-canvas" width="1280" height="720"></canvas>
+    <section id="title-overlay" class="overlay hidden" aria-label="Title Screen">
+      <div class="parchment-card">
+        <div class="crest">✦ CINDERFEN ✦</div>
+        <h1>Ember &amp; Mire Survival</h1>
+        <p class="tagline">Gather timber, flint, glowberries, and ember cores. Build firelight before dusk. Survive the Ash Hounds, Gloom Wraiths, and caldera storms.</p>
+        <div class="controls-grid">
+          <div><strong>WASD / Arrows</strong><span>Move</span></div>
+          <div><strong>Mouse + Left Click</strong><span>Harvest / Strike / Place</span></div>
+          <div><strong>Space</strong><span>Dodge Dash</span></div>
+          <div><strong>E / F</strong><span>Eat Stew or Berry / Stoke Fire</span></div>
+          <div><strong>C</strong><span>Toggle Craft Ledger</span></div>
+          <div><strong>1 – 6</strong><span>Select Build or Tool</span></div>
+        </div>
+        <button id="start-btn" type="button">Enter the Mire</button>
+      </div>
+    </section>
+    <section id="gameover-overlay" class="overlay hidden" aria-label="Game Over">
+      <div class="parchment-card">
+        <div class="crest">✦ THE EMBER FADES ✦</div>
+        <h2 id="gameover-title">Claimed by the Mire</h2>
+        <p id="gameover-stats" class="tagline"></p>
+        <button id="restart-btn" type="button">Kindle Again</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
